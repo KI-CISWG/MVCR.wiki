@@ -7,11 +7,12 @@ Welcome to the MVCR wiki!
 
  
 **For CIS-GitHub Issues**
-* Active Issues
+* [Active Issues](https://github.com/KI-CISWG/MVCR/issues)
 * Closed Issues
 
 **Participate**
-* CIS Email Archives
-* Subscribe
-* Join Work Group
+* [CIS Email Archive](http://kantarainitiative.org/pipermail/wg-infosharing/)
+* [Subscribe To Mailing List](http://kantarainitiative.org/mailman/listinfo/wg-infosharing/)
+* [Join Work Group](http://signup.kantarainitiative.org/?selectedGroup=3)(and get a consent receipt)
+
 
